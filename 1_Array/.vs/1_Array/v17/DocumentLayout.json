@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\HLPM\\HLPM\\1_Array\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2FA2A97-F57F-4A39-BC2F-865C865998B5}|1_Array\\1_Array.csproj|c:\\users\\\u043C\u0438\u0445\u0430\u0438\u043B\\desktop\\hlpm\\hlpm\\1_array\\1_array\\arraywithrepeats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2FA2A97-F57F-4A39-BC2F-865C865998B5}|1_Array\\1_Array.csproj|solutionrelative:1_array\\arraywithrepeats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2FA2A97-F57F-4A39-BC2F-865C865998B5}|1_Array\\1_Array.csproj|c:\\users\\\u043C\u0438\u0445\u0430\u0438\u043B\\desktop\\hlpm\\hlpm\\1_array\\1_array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2FA2A97-F57F-4A39-BC2F-865C865998B5}|1_Array\\1_Array.csproj|solutionrelative:1_array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ArrayWithRepeats.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\HLPM\\HLPM\\1_Array\\1_Array\\ArrayWithRepeats.cs",
+              "RelativeDocumentMoniker": "1_Array\\ArrayWithRepeats.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\HLPM\\HLPM\\1_Array\\1_Array\\ArrayWithRepeats.cs",
+              "RelativeToolTip": "1_Array\\ArrayWithRepeats.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAcwDkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T16:11:26.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\HLPM\\HLPM\\1_Array\\1_Array\\Program.cs",
+              "RelativeDocumentMoniker": "1_Array\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\HLPM\\HLPM\\1_Array\\1_Array\\Program.cs",
+              "RelativeToolTip": "1_Array\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T07:55:18.934Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
