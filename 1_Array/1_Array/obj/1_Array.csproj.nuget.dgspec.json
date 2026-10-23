@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Михаил\\Desktop\\HLPM\\HLPM\\1_Array\\1_Array\\1_Array.csproj": {}
+    "C:\\Users\\Михаил\\Desktop\\учеба\\HLPM\\1_Array\\1_Array\\1_Array.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Михаил\\Desktop\\HLPM\\HLPM\\1_Array\\1_Array\\1_Array.csproj": {
+    "C:\\Users\\Михаил\\Desktop\\учеба\\HLPM\\1_Array\\1_Array\\1_Array.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Михаил\\Desktop\\HLPM\\HLPM\\1_Array\\1_Array\\1_Array.csproj",
+        "projectUniqueName": "C:\\Users\\Михаил\\Desktop\\учеба\\HLPM\\1_Array\\1_Array\\1_Array.csproj",
         "projectName": "1_Array",
-        "projectPath": "C:\\Users\\Михаил\\Desktop\\HLPM\\HLPM\\1_Array\\1_Array\\1_Array.csproj",
+        "projectPath": "C:\\Users\\Михаил\\Desktop\\учеба\\HLPM\\1_Array\\1_Array\\1_Array.csproj",
         "packagesPath": "C:\\Users\\Михаил\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Михаил\\Desktop\\HLPM\\HLPM\\1_Array\\1_Array\\obj\\",
+        "outputPath": "C:\\Users\\Михаил\\Desktop\\учеба\\HLPM\\1_Array\\1_Array\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -65,7 +65,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

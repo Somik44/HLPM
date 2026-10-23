@@ -11,11 +11,11 @@ class Program
 
         while (running)
         {
-            Console.WriteLine("\n\n================ ГЛАВНОЕ МЕНЮ ================");
-            Console.WriteLine("1. Задача 'Морской бой' (Battleship)");
-            Console.WriteLine("2. Задача 'Перестановка половин массива' (RemoveArray)");
-            Console.WriteLine("3. Работа с массивами (MyArray)");
-            Console.WriteLine("4. Задача 'Массив с повторами' (ArrayWithRepeats)"); // НОВЫЙ ПУНКТ
+            Console.WriteLine("\n\nМЕНЮ");
+            Console.WriteLine("1. Задача Морской бой");
+            Console.WriteLine("2. Задача Перестановка половин массива");
+            Console.WriteLine("3. Работа с массивами");
+            Console.WriteLine("4. Задача Массив с повторами");
             Console.WriteLine("0. Выход");
             Console.Write("Выберите пункт: ");
 
@@ -28,13 +28,13 @@ class Program
             switch (choice)
             {
                 case 1:
-                    Console.WriteLine("\n--- Генерация карты Морского боя ---");
+                    Console.WriteLine("\nГенерация карты Морского боя");
                     Battleship battleship = new Battleship();
                     battleship.SetMap();
                     break;
 
                 case 2:
-                    Console.WriteLine("\n--- Перестановка половин массива ---");
+                    Console.WriteLine("\nПерестановка половин массива");
                     Console.Write("Введите размер массива N: ");
                     if (int.TryParse(Console.ReadLine(), out int N) && N > 0)
                     {
@@ -57,7 +57,7 @@ class Program
 
                 case 0:
                     running = false;
-                    Console.WriteLine("Выход из программы...");
+                    Console.WriteLine("Выход из программы");
                     break;
 
                 default:
@@ -72,7 +72,7 @@ class Program
         bool subRunning = true;
         while (subRunning)
         {
-            Console.WriteLine("\n\n------------- МЕНЮ РАБОТЫ С МАССИВАМИ -------------");
+            Console.WriteLine("\n\nМЕНЮ РАБОТЫ С МАССИВАМИ");
             Console.WriteLine("1. Создать случайный Массив 1");
             Console.WriteLine("2. Создать случайный Массив 2");
             Console.WriteLine("3. Вывести оба массива");
