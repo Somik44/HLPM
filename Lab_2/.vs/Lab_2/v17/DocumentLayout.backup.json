@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{6B23D1B8-B2A9-41F4-A7A9-0A42D4EAB0FD}|Lab_2\\Lab_2.csproj|c:\\users\\\u043C\u0438\u0445\u0430\u0438\u043B\\desktop\\\u0443\u0447\u0435\u0431\u0430\\hlpm\\lab_2\\lab_2\\deque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B23D1B8-B2A9-41F4-A7A9-0A42D4EAB0FD}|Lab_2\\Lab_2.csproj|solutionrelative:lab_2\\deque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6B23D1B8-B2A9-41F4-A7A9-0A42D4EAB0FD}|Lab_2\\Lab_2.csproj|c:\\users\\\u043C\u0438\u0445\u0430\u0438\u043B\\desktop\\\u0443\u0447\u0435\u0431\u0430\\hlpm\\lab_2\\lab_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6B23D1B8-B2A9-41F4-A7A9-0A42D4EAB0FD}|Lab_2\\Lab_2.csproj|solutionrelative:lab_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6B23D1B8-B2A9-41F4-A7A9-0A42D4EAB0FD}|Lab_2\\Lab_2.csproj|c:\\users\\\u043C\u0438\u0445\u0430\u0438\u043B\\desktop\\\u0443\u0447\u0435\u0431\u0430\\hlpm\\lab_2\\lab_2\\deque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B23D1B8-B2A9-41F4-A7A9-0A42D4EAB0FD}|Lab_2\\Lab_2.csproj|solutionrelative:lab_2\\deque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6B23D1B8-B2A9-41F4-A7A9-0A42D4EAB0FD}|Lab_2\\Lab_2.csproj|c:\\users\\\u043C\u0438\u0445\u0430\u0438\u043B\\desktop\\\u0443\u0447\u0435\u0431\u0430\\hlpm\\lab_2\\lab_2\\queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B23D1B8-B2A9-41F4-A7A9-0A42D4EAB0FD}|Lab_2\\Lab_2.csproj|solutionrelative:lab_2\\queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B23D1B8-B2A9-41F4-A7A9-0A42D4EAB0FD}|Lab_2\\Lab_2.csproj|c:\\users\\\u043C\u0438\u0445\u0430\u0438\u043B\\desktop\\\u0443\u0447\u0435\u0431\u0430\\hlpm\\lab_2\\lab_2\\stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B23D1B8-B2A9-41F4-A7A9-0A42D4EAB0FD}|Lab_2\\Lab_2.csproj|solutionrelative:lab_2\\stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B23D1B8-B2A9-41F4-A7A9-0A42D4EAB0FD}|Lab_2\\Lab_2.csproj|c:\\users\\\u043C\u0438\u0445\u0430\u0438\u043B\\desktop\\\u0443\u0447\u0435\u0431\u0430\\hlpm\\lab_2\\lab_2\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B23D1B8-B2A9-41F4-A7A9-0A42D4EAB0FD}|Lab_2\\Lab_2.csproj|solutionrelative:lab_2\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,26 +38,65 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Deque.cs",
-              "DocumentMoniker": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Deque.cs",
-              "RelativeDocumentMoniker": "Lab_2\\Deque.cs",
-              "ToolTip": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Deque.cs",
-              "RelativeToolTip": "Lab_2\\Deque.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIsAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "Validator.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Validator.cs",
+              "RelativeDocumentMoniker": "Lab_2\\Validator.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Validator.cs",
+              "RelativeToolTip": "Lab_2\\Validator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T15:43:04.651Z",
+              "WhenOpened": "2026-10-23T14:40:21.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Queue.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Queue.cs",
+              "RelativeDocumentMoniker": "Lab_2\\Queue.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Queue.cs",
+              "RelativeToolTip": "Lab_2\\Queue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-23T14:27:01.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Stack.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Stack.cs",
+              "RelativeDocumentMoniker": "Lab_2\\Stack.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Stack.cs",
+              "RelativeToolTip": "Lab_2\\Stack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-23T14:40:20.388Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Deque.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Deque.cs",
+              "RelativeDocumentMoniker": "Lab_2\\Deque.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Deque.cs",
+              "RelativeToolTip": "Lab_2\\Deque.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-23T14:27:01.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Program.cs",
               "RelativeDocumentMoniker": "Lab_2\\Program.cs",
-              "ToolTip": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Program.cs*",
-              "RelativeToolTip": "Lab_2\\Program.cs*",
-              "ViewState": "AgIAAIAAAAAAAAAAAAAowL0AAAAeAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\\u041C\u0438\u0445\u0430\u0438\u043B\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\HLPM\\Lab_2\\Lab_2\\Program.cs",
+              "RelativeToolTip": "Lab_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJgAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-22T14:21:26.957Z",
               "EditorCaption": ""
